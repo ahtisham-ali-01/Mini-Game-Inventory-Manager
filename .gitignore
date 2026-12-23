@@ -1,0 +1,8 @@
+build*/
+*.exe
+*.o
+*.obj
+__pycache__/
+*.pro.user
+CMakeLists.txt.user
+weapons.txt
